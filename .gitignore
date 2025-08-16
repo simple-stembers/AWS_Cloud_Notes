@@ -1,0 +1,9 @@
+# dependencies / build artifacts
+backend/node_modules/
+.aws-sam/
+# local/temp files
+policy.json
+distribution.json
+*.log
+.DS_Store
+.vscode/
